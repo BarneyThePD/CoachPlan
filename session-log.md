@@ -723,3 +723,24 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 **Totals:** 25 min cycling / **6.53 km displayed across two different bikes** (distances not comparable to Wattbike); **9 strength working sets**. Leg extension machine unavailable, omitted.
 
 **Symptoms:** Rib felt fine during session and had barely bothered user over the preceding two days. Heel described as generally 'ropey' but **not newly aggravated** by the workout. Continue GP-prescribed stretches, monitor symptoms and seek reassessment if persisting/worsening.
+
+
+---
+
+## 29 November 2026 — Wattbike, lower-body strength and easy cycling
+
+**Context:** Low-impact gym session with ongoing heel and rib symptom monitoring. User reported both heel and rib felt fine during and immediately after workout.
+
+**Wattbike:** 20:00, **7.55 km**, average 89 W, peak 170 W, 175 kcal (machine estimate). Longest recent continuous Wattbike ride. Cadence lower than initially suggested at times; focused on power.
+
+**Hip abduction (outwards):** 15 × 57.5 kg (easyish); 15 × 60 kg (fine); **15 × 65 kg** (felt good).
+
+**Hip adduction (inwards):** 12 × 60 kg (good); 12 × 65 kg; 12 × 65 kg. Width setting previously established at 4; not reconfirmed for this session.
+
+**Seated leg curls:** 12 × 35 kg (good); 12 × 40 kg (marked sensation in calves/back of shins); 12 × 35 kg (calf involvement persisted). Recheck machine setup and technique next session; do not assume higher load is better until target hamstring engagement is clearer.
+
+**Seated leg extensions:** 12 × 27.5 kg; 12 × 27.5 kg; 12 × 30 kg (felt good).
+
+**Life Fitness exercise bike:** 10:01, **3.12 km**, average 60 W, average 76 RPM, average HR 127 bpm, max HR 131 bpm, 58 kcal (machine estimate), comfortable easy cooldown.
+
+**Totals:** **30:01 cycling / 10.67 km displayed across different bike types**, **12 strength working sets**. Distances across machines not directly comparable. Both heel and rib felt fine at finish; monitor next-day symptoms and continue prescribed stretches.

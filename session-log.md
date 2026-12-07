@@ -744,3 +744,22 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 **Life Fitness exercise bike:** 10:01, **3.12 km**, average 60 W, average 76 RPM, average HR 127 bpm, max HR 131 bpm, 58 kcal (machine estimate), comfortable easy cooldown.
 
 **Totals:** **30:01 cycling / 10.67 km displayed across different bike types**, **12 strength working sets**. Distances across machines not directly comparable. Both heel and rib felt fine at finish; monitor next-day symptoms and continue prescribed stretches.
+
+
+---
+
+## 7 December 2026 — London gym low-impact session
+
+**Context:** Returned to gym after a break. Rib symptoms intermittent but mostly okay; heel still troublesome outside exercise. Chose low-impact cycling and supported lower-body machines, avoiding running and loaded upper-body/core work.
+
+**Exercise bike:** 21 minutes on a standard bike (0–99 resistance scale); first 5 min at level 15, next ~10 min at level 20, eased to level 15 for the finish. Distance not reported.
+
+**Hip abduction (outwards):** 15 × 65 kg (fine); 15 × 65 kg; **15 × 70 kg**.
+
+**Hip adduction (inwards):** 12 × 70 kg (fine); 12 × 70 kg; 12 × 70 kg. Starting width 4 recommended; not explicitly reconfirmed.
+
+**Seated leg extensions:** 12 × 30 kg (comfortable); 12 × 35 kg; 12 × 35 kg.
+
+**Totals:** **21 minutes cycling**, **9 strength working sets**. Seated leg curls omitted due to time; prior calf-dominant sensation remains a technique consideration.
+
+**Symptoms:** Rib remained comfortable during workout. Heel still problematic generally, but no exercise-related flare-up reported. Monitor next-day response and continue clinician-prescribed exercises; seek reassessment if persistent or worsening.

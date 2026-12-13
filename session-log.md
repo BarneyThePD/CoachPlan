@@ -763,3 +763,22 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 **Totals:** **21 minutes cycling**, **9 strength working sets**. Seated leg curls omitted due to time; prior calf-dominant sensation remains a technique consideration.
 
 **Symptoms:** Rib remained comfortable during workout. Heel still problematic generally, but no exercise-related flare-up reported. Monitor next-day response and continue clinician-prescribed exercises; seek reassessment if persistent or worsening.
+
+
+---
+
+## 13 December 2026 — Wattbike and lower-body strength
+
+**Context:** Gym session the day after a short upper-body dumbbell workout. Continued low-impact aerobic work and seated lower-body strength while monitoring persistent heel symptoms and recently improved rib discomfort. User reported feeling fine during bike; no injury flare-up reported during session.
+
+**Wattbike:** 20 minutes, **7.55 km**, average **89 W**, average cadence **55 RPM**. Air resistance 3, magnetic 2. For future sessions, consider reducing resistance and increasing cadence gradually to avoid high pedal force while heel is symptomatic.
+
+**Seated leg curls:** 12 × 30 kg (fine); 12 × 35 kg (felt effort just above knees); 12 × 35 kg. Monitor whether sensation is ordinary hamstring effort versus knee discomfort.
+
+**Seated leg extensions:** 12 × 35 kg; 12 × 40 kg (doable); 12 × 40 kg.
+
+**Hip abduction (outwards):** 15 × 67.5 kg (initial setting accidental); 15 × 70 kg (comfortable); **12 × 75 kg**.
+
+**Hip adduction (inwards):** 12 × 70 kg; 12 × 70 kg; final set at **75 kg**, completed (target 10–12 reps; exact reps not confirmed). Width setting 4 advised, not explicitly reconfirmed.
+
+**Totals:** **20 minutes cycling / 7.55 km** and **12 working strength sets**. New top set weights for leg extensions, hip abduction and hip adduction. Check heel and rib later and next morning; continue clinician-directed rehab and avoid painful loading.

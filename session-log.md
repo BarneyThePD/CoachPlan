@@ -782,3 +782,22 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 **Hip adduction (inwards):** 12 × 70 kg; 12 × 70 kg; final set at **75 kg**, completed (target 10–12 reps; exact reps not confirmed). Width setting 4 advised, not explicitly reconfirmed.
 
 **Totals:** **20 minutes cycling / 7.55 km** and **12 working strength sets**. New top set weights for leg extensions, hip abduction and hip adduction. Check heel and rib later and next morning; continue clinician-directed rehab and avoid painful loading.
+
+
+---
+
+## 17 December 2026 — Wattbike and lower-body strength
+
+**Context:** Low-impact gym session with persistent heel symptoms but rib largely recovered. Both injuries felt fine during and at end of session. No running or additional arm work.
+
+**Wattbike:** 20 minutes, **7.49 km**, average **87 W**. Air resistance 3, magnetic resistance 2. Kept cadence comfortable rather than forcing higher RPM.
+
+**Seated leg extensions:** Set 1: 12 × 40 kg; sets 2 and 3 completed, assumed 12 × 40 kg each based on planned sets (weight not explicitly reconfirmed).
+
+**Seated leg curls:** 12 × 35 kg; 12 × 40 kg; 12 × 35 kg. Reported ordinary calf muscle fatigue at 40 kg, not pain; continued to feel calf involvement. Check setup/technique next time.
+
+**Hip abduction (outwards):** 15 × 75 kg; 15 × 75 kg; **15 × 80 kg** (new top set).
+
+**Hip adduction (inwards):** 12 × 75 kg; 12 × 75 kg; final set at **80 kg**, completed (exact reps not explicitly confirmed; target 10–12). New top weight.
+
+**Totals:** **20 minutes cycling / 7.49 km**, **12 working strength sets**. Both heel and rib comfortable during session and immediately after. Chose to finish without additional arm work. Monitor next-day heel response and continue prescribed rehab.

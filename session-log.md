@@ -801,3 +801,18 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 **Hip adduction (inwards):** 12 × 75 kg; 12 × 75 kg; final set at **80 kg**, completed (exact reps not explicitly confirmed; target 10–12). New top weight.
 
 **Totals:** **20 minutes cycling / 7.49 km**, **12 working strength sets**. Both heel and rib comfortable during session and immediately after. Chose to finish without additional arm work. Monitor next-day heel response and continue prescribed rehab.
+
+
+---
+
+## 18 December 2026 — Home upper-body and core
+
+**Session:** Home dumbbell upper-body and core workout.
+
+- **Single-arm dumbbell rows:** 2 × 10 each side at 12 kg.
+- **Dumbbell overhead press:** 2 × 8 at 12 kg per hand; first set felt good.
+- **Dumbbell biceps curls:** Set 1: 5 reps at 12 kg per hand; set 2 completed at 12 kg per hand (exact rep count not confirmed; target 4–5).
+- **Front plank:** 2 × 45 seconds.
+- **Side plank:** 1 × 30 seconds each side.
+
+**Totals:** 6 upper-body working sets plus 4 plank holds (two front, one each side). User reported feeling fine and wants rib treated as resolved, without routine rib-related check-ins in future coaching. Continue to progress training based on performance and normal symptom-guided judgment.

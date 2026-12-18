@@ -242,3 +242,14 @@ Strength remains subordinate to running. Two short, high-quality sessions per we
 **Reason:** Several near-maximal efforts were stacked with parkrun and strength; cardiovascular progress has outpaced apparent musculoskeletal recovery. Recovery and consistency are now the higher-value levers. This is not a diagnosis of overtraining syndrome.
 
 **Data integrity:** The earlier August fitness estimates and projections remain historical snapshots, not current guidance. 5k estimates are unverified until a rested race/test. Exact 10k lifetime PB is still unconfirmed (~53 min).
+
+
+---
+
+## 18 December 2026 — Active coaching update (supersedes August/October prescriptions)
+
+**Evidence:** Last treadmill run 28 Oct 50 min/7.93 km. Persistent right heel pain with ordinary walking and first steps despite reduced running and GP-prescribed stretching; no confirmed specific diagnosis. Low-impact cycling maintained in Nov/Dec, Wattbike typically 20 min at ~87–89 W. Supported leg-machine strength improved markedly (17 Dec hip abduction 15@80 kg; hip adduction final set @80 kg; leg extension up to 40 kg; curl up to 40 kg). Home upper body/core resumed 18 Dec: rows 2×10/side@12 kg, press 2×8@2×12 kg, curls 2 sets @2×12 kg, front plank 2×45 s and side plank 30 s/side. Rib reported resolved; athlete explicitly requests no routine rib questions.
+
+**Decision:** Replace October return-to-running calendar with a symptom-led low-impact block. Maintain cycling and strength, seek targeted physio/podiatry or GP reassessment for persistent heel symptoms, and introduce graded calf/soleus/single-leg work only as tolerated and ideally clinician-guided. Return to running through easy run–walk only after normal walking/first-step symptoms settle. No current fresh 5k fitness estimate; October pace remains historical.
+
+**Reason:** Aerobic and gym-strength continuity is useful, but does not establish readiness of the foot for repetitive running impact. Preserve consistency without extending the injury. Historical notes above remain archived context, not active instructions.

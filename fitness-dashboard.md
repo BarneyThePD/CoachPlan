@@ -1,138 +1,59 @@
 # Fitness Dashboard
 
-Last updated: **8 October 2026**
+**Updated: 18 December 2026.** For full sessions see [session-log.md](session-log.md); for active prescription see [current-block.md](current-block.md).
 
-This file tracks high-signal fitness benchmarks alongside the detailed `session-log.md`. It should be updated when a session materially changes a benchmark rather than after every workout.
+## Current snapshot
 
-## Current headline
+- **Running status:** paused due to persistent right heel symptoms; last treadmill run **28 October 2026**, 50 min / 7.93 km. Current fresh 5k/10k ability **unknown**, not inferred from October workouts.
+- **Aerobic maintenance:** 20–30 minutes low-impact cycling per gym session, typically Wattbike ~82–89 W on 15–20 min blocks. Latest 17 Dec: **20 min / 7.49 km / 87 W**.
+- **Strength:** marked increases on supported machines across November–December; upper body and core resumed. Machine weights are not necessarily comparable across gym locations.
+- **Heel:** still troublesome in everyday walking/first steps; requires targeted reassessment and graded loading plan.
+- **Rib:** user reports resolved; no routine check-ins requested.
 
-- **Estimated fresh 5k:** ~25:15–25:45 (working estimate; not a measured race result)
-- **Fastest recent embedded rolling 5k:** ~26:57 (27 September)
-- **60-minute treadmill distance:** **10.02 km** (2 October), including the first 5 min walking @ 6.5 km/h
-- **Highest sustained quality pace:** **13.5 km/h for 4 min** (6 October)
-- **13.0 km/h status:** 4 min continuous on 6 October; followed by 4 min @ 13.5
-- **10k sub-60 including walk:** achieved ⭐\n- **Current recovery status (8 Oct):** 45 min / 7.26 km session stopped early due to fatigue, lower-leg/foot soreness and work/sleep stress; deload indicated.
-- **Historical 5k PB:** **22:50**
-- **Historical 10k PB:** approximately **53:00** — exact time still to confirm
+## Recent Wattbike benchmarks
 
-## Target ladder
+| Date | Duration | Distance | Average power |
+| --- | ---: | ---: | ---: |
+| 15 Nov (first ride) | 15:02 | 5.45 km | 82 W |
+| 22 Nov (first ride) | 15:06 | 5.56 km | 85 W |
+| 29 Nov | 20:00 | 7.55 km | 89 W |
+| 13 Dec | 20:00 | 7.55 km | 89 W |
+| 17 Dec | 20:00 | 7.49 km | 87 W |
 
-### 5k
+Other bikes use different distance/resistance models; do not compare distances across types. These sessions are aerobic maintenance, not a measured cycling FTP.
 
-- **Sub-25:00** — next major 5k milestone
-- **Break 22:50 PB** ⭐
-- **Sub-22**
-- **Sub-21**
-- **Sub-20** — long-term stretch target
+## Strength — recent top completed sets
 
-Reference paces:
+| Exercise | 9 Nov | Latest verified performance |
+| --- | --- | --- |
+| Hip abduction | 15@42.5 kg | **15@80 kg** (17 Dec) |
+| Hip adduction | 12@42.5 kg | **80 kg final set** (17 Dec; exact reps not confirmed) |
+| Seated leg curl | 12@25 kg | 12@40 kg (17 Dec; calf involvement) |
+| Seated leg extension | Not performed | 12@40 kg (17 Dec; 3 sets reported, final two weights inferred) |
+| Single-arm row | — | 2×10/side @12 kg (18 Dec) |
+| Overhead press | — | 2×8 @2×12 kg (18 Dec) |
+| Biceps curl | — | 5 @2×12 kg, then second set at same load (18 Dec) |
+| Front plank | — | 2×45 sec (18 Dec) |
+| Side plank | — | 30 sec per side (18 Dec) |
 
-| Target | Pace / km | Treadmill speed |
-| --- | ---: | ---: |
-| 25:00 | 5:00 | 12.0 km/h |
-| 22:50 PB | ~4:34 | ~13.14 km/h |
-| 20:00 | 4:00 | 15.0 km/h |
+## Historical running benchmarks (not current predictions)
 
-### 10k
+- **24 May 2026 Edinburgh Marathon:** 5:38:37.
+- **2 October:** **10.02 km in 60 min**, including 5 min walking @6.5 km/h.
+- **6 October:** 4 min @13.0 km/h (HR 187), then 4 min @13.5 (HR 189).
+- **28 October:** 50 min / 7.93 km, HR 197 at finish. Historical reconstructed rolling 5k estimate in log is not a measured split and may be inaccurate.
+- **5k lifetime PB:** 22:50; **10k lifetime PB:** ~53:00, exact unconfirmed.
+- Last reliable outdoor 5k results in early October were around 28 min, including parkruns with family/contextual limitations.
 
-- **Sub-60 including 5-min walk** — achieved 2 Oct ⭐
-- **Sub-55** — intermediate marker
-- **Break ~53:00 PB** ⭐ (replace with exact PB when confirmed)
-- **Sub-50** — major target
+## Goal ladder
 
-Reference paces:
+**5k:** sub-25 → beat 22:50 lifetime PB → sub-22 → sub-21 → long-term sub-20.
 
-| Target | Pace / km | Treadmill speed |
-| --- | ---: | ---: |
-| 60:00 | 6:00 | 10.0 km/h |
-| 55:00 | 5:30 | 10.91 km/h |
-| 53:00 | 5:18 | 11.32 km/h |
-| 50:00 | 5:00 | 12.0 km/h |
+**10k:** sub-60 incl. 5-min walk achieved → sub-55 → beat ~53:00 PB → sub-50 → aspirational sub-45.
 
-## Running milestone timeline
+## What to track next
 
-| Date | Milestone |
-| --- | --- |
-| 11 Aug | 2 × 8 min @ 12.0 km/h |
-| 18 Aug | 4 × 3 min @ 12.5 km/h |
-| 6 Sep | First sustained 3 min @ 13.0 km/h late in 56-min session |
-| 27 Sep | 13.0 re-established after Vegas interruption |
-| 30 Sep | 2 × 3 min @ 13.0 + **3 min @ 13.5 km/h** |
-| 2 Oct | **10.02 km in 60 min including 5-min walk** |\n| 3 Oct | 28:04 parkrun after previous day's hard 10k; 3×10 incline press and pulldown |\n| 6 Oct | **4 min @ 13.0 + 4 min @ 13.5**; HR 187 / 189 |\n| 8 Oct | **45 min / 7.26 km**, ended early feeling depleted; recovery signal |
-
-## Embedded 5k trend
-
-These are reconstructed rolling 5k splits from mixed treadmill sessions, not standalone 5k races, so session structure affects comparability.
-
-| Date | Fastest rolling 5k |
-| --- | ---: |
-| 6 Sep | ~27:22 |
-| 27 Sep | **~26:57** |
-| 30 Sep | ~27:25 |
-| 2 Oct | ~27:04 |
-
-Current best in this tracked set: **~26:57**.
-
-## Endurance progression
-
-Selected longer treadmill sessions:
-
-| Date | Duration | Distance | Key context |
-| --- | ---: | ---: | --- |
-| 11 Aug | 45 min | 7.29 km | Included 2 × 8 min @ 12.0 |
-| 18 Aug | 48 min | 7.75 km | Included 4 × 3 min @ 12.5 |
-| 20 Aug | 55 min | 8.80 km | Sustained aerobic/threshold progression |
-| 6 Sep | 56 min | 8.99 km | First 3 min @ 13.0 |
-| 27 Sep | 55 min | 8.85 km | 12.5 / 12.5 / 13.0 quality |
-| 2 Oct | **60 min** | **10.02 km** | First 10k inside 60 incl. walk |
-
-## Strength dashboard
-
-### Upper body
-
-- **Dumbbell overhead press:** **3 × 10 @ 2 × 9.5 kg**
-  - Progression: 3×8 → 3×9 → 3×10
-  - Next: 3×11, then 3×12 before increasing load
-- **Lateral incline press:** **3 × 10 @ 10 kg per side**
-  - Initial baseline: 3×8
-  - Progress toward 3×12 before increasing load
-- **Single-arm row:** **3 × 10 each side @ 9.5 kg**
-  - Start left; right matches left
-- **Cable lat pulldown:** **3 × 10 @ 36.5 kg** confirmed on 3 October
-  - Progress reps toward 3×11–12 before increasing load
-
-### Lower body / running support
-
-- **Split squat:** 3 × 8 each leg @ 2 × 9.5 kg full-session baseline; often 2 sets before run days
-- **RDL:** 3 × 10 @ 2 × 9.5 kg baseline
-  - Monitor lower-back loading; hinge/bracing and range remain priorities
-- **Straight-knee calf raise:** 3 × 15 @ 2 × 9.5 kg
-- **Bent-knee calf raise:** **2 × 15 @ 2 × 9.5 kg** recent progression
-
-### Core
-
-- Front plank: **2 × 45 sec**
-- Side plank: **2 × 30 sec each side**
-
-## Current training interpretation
-
-The major change through August–October is that both ends of the performance curve are improving:
-
-1. **Speed ceiling:** sustained quality work progressed from 12.0 → 12.5 → 13.0 → 13.5 km/h.
-2. **Durability:** longer sessions progressed to 10.02 km in 60 minutes despite the opening five minutes being walked.
-3. **Current limiter:** sustaining the faster speeds for longer, rather than basic mechanics/leg turnover at those speeds.
-4. **Immediate priority as of 8 October:** recover from accumulated fatigue and first-step foot/lower-leg soreness; restart genuinely easy aerobic running before another quality progression. A fresh rested 5k benchmark remains needed.
-5. **Strength priority:** continue double-progression (reps first, then load) so the programme supports both running durability and visible physique development.
-
-## Rules for updating this dashboard
-
-Update when one of the following changes materially:
-
-- fresh 5k estimate after strong new evidence;
-- actual 5k/10k result or PB;
-- fastest embedded 5k;
-- 60-minute distance;
-- highest sustained multi-minute pace;
-- meaningful interval-volume milestone at 13.0+;
-- major strength baseline/progression;
-- target achieved.
+1. Heel first-step and walking symptoms; response the morning after strength/cycling and clinician-guided rehab.
+2. Total weekly low-impact aerobic minutes and perceived effort; aim for sustainable consistency, not just power peaks.
+3. Strength load, reps, machine used and reps-in-reserve; avoid treating all gym stacks as interchangeable.
+4. On safe return to running, first track **pain-free run–walk minutes and next-day response**, then easy continuous duration, and only later speed/5k results.

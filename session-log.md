@@ -828,10 +828,10 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 
 **Seated leg extensions:** 12 × 40 kg; **12 × 45 kg**; **12 × 45 kg**. New working weight.
 
-**Hip abduction (outwards):** 15 × 80 kg; **15 × 85 kg**; final set at **85 kg**, completed (exact reps not confirmed). User noted naturally limited hip opening range; compare weights only at consistent comfortable range and technique.
+**Hip abduction (outwards):** 15 × 80 kg; **15 × 85 kg**; **15 × 85 kg** on the final set (confirmed). User noted naturally limited hip opening range; compare weights only at consistent comfortable range and technique.
 
 **Hip adduction (inwards):** 12 × 80 kg (relatively easy); **12 × 85 kg**; **12 × 85 kg**. Comfortable starting position 4.
 
 **Chest press machine:** 12 × 25 kg (fine); 10 × 35 kg; 8 × 35 kg. New machine baseline.
 
-**Totals:** 30 min cycling, **15 completed strength sets** across five exercises. New top loads of 45 kg leg extension, 85 kg abduction, 85 kg adduction. No lat pulldown due to time. Session completed; exact final abduction reps unconfirmed.
+**Totals:** 30 min cycling, **15 completed strength sets** across five exercises. New top loads of 45 kg leg extension, 85 kg abduction, 85 kg adduction. No lat pulldown due to time. Session completed; final abduction set confirmed as 15 reps.

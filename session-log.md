@@ -816,3 +816,22 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 - **Side plank:** 1 × 30 seconds each side.
 
 **Totals:** 6 upper-body working sets plus 4 plank holds (two front, one each side). User reported feeling fine and wants rib treated as resolved, without routine rib-related check-ins in future coaching. Continue to progress training based on performance and normal symptom-guided judgment.
+
+
+---
+
+## 20 December 2026 — Wattbike and full-body gym strength
+
+**Wattbike:** 30:00, **11.53 km**, average **93 W**, average **57 RPM**. Cumulative average 73 W at 5 min, 86 W at 15 min, 95 W at 25 min; final 93 W. Air resistance 6/magnetic 1 during middle blocks, cadence ~60 RPM after adjustment. User reported getting nicely out of breath. Longer and higher-average-power ride than 17 Dec (20 min, 87 W).
+
+**Seated leg curls:** 12 × 35 kg (fine); 12 × 40 kg (back-of-calf involvement); 12 × 35 kg (foot position adjusted, possibly slightly better). Continue to refine setup and hamstring engagement.
+
+**Seated leg extensions:** 12 × 40 kg; **12 × 45 kg**; **12 × 45 kg**. New working weight.
+
+**Hip abduction (outwards):** 15 × 80 kg; **15 × 85 kg**; final set at **85 kg**, completed (exact reps not confirmed). User noted naturally limited hip opening range; compare weights only at consistent comfortable range and technique.
+
+**Hip adduction (inwards):** 12 × 80 kg (relatively easy); **12 × 85 kg**; **12 × 85 kg**. Comfortable starting position 4.
+
+**Chest press machine:** 12 × 25 kg (fine); 10 × 35 kg; 8 × 35 kg. New machine baseline.
+
+**Totals:** 30 min cycling, **15 completed strength sets** across five exercises. New top loads of 45 kg leg extension, 85 kg abduction, 85 kg adduction. No lat pulldown due to time. Session completed; exact final abduction reps unconfirmed.

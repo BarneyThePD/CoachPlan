@@ -835,3 +835,20 @@ Both rows and overhead press progressed from 9.5 kg to 12 kg dumbbells. The new 
 **Chest press machine:** 12 × 25 kg (fine); 10 × 35 kg; 8 × 35 kg. New machine baseline.
 
 **Totals:** 30 min cycling, **15 completed strength sets** across five exercises. New top loads of 45 kg leg extension, 85 kg abduction, 85 kg adduction. No lat pulldown due to time. Session completed; final abduction set confirmed as 15 reps.
+
+
+---
+
+## 22 December 2026 — Wattbike intervals and upper-body gym
+
+**Wattbike:** 25:00, **9.77 km**, average **97 W**. Planned interval structure: 5-min easy warm-up, three 4-min harder efforts separated by 3-min easy recovery, 2-min cooldown. User reported effort felt fine at 16 min; exact individual interval power not recorded. Higher average power than 20 Dec's 30-min / 93 W ride, but shorter duration.
+
+**Hip abduction (outwards):** **2 × 15 @ 85 kg**, controlled comfortable range.
+
+**Single-arm dumbbell rows:** **3 × 12 each arm @ 12.5 kg**, knee and hand supported on bench. Progression from 18 Dec home session (2 × 10 each side @ 12 kg).
+
+**Lat pulldowns:** **12 × 33 kg; 12 × 36.5 kg; 10 × 36.5 kg**. Second set near limit; third stopped at 10 when form began to deteriorate.
+
+**Chest press machine:** **2 × 10 @ 35 kg**. Progression from 20 Dec working sets at 35 kg (10 and 8 reps).
+
+**Totals:** **25 min cycling, 10 strength working sets** (2 abduction, 3 rows, 3 pulldowns, 2 chest press). Busy gym required exercise-order adjustments; no leg extensions. Upper-body emphasis supports combined physique and running goals. All sets and reps confirmed by athlete.
